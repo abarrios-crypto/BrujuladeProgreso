@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brújula de Análisis y Fundamentos</title>
     <!-- Carga de Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com  "></script>
     <!-- Configuración de Tailwind para un tema de aventura/mapa -->
     <script>
         tailwind.config = {
@@ -36,9 +36,9 @@
         }
         .paper-texture {
             background-color: #FFFDD0;
-            border: 4px solid #6F4E37;
+            border: 4px solid #map-brown;
             box-shadow: 10px 10px 0px 0px rgba(63, 44, 44, 0.4);
-            min-height: 80vh;
+            min-height: 80vh; /* Asegura que la tarjeta sea grande */
         }
         .compass-card {
             background: linear-gradient(145deg, #ffffff 5%, #FFFDD0 100%);
@@ -50,10 +50,10 @@
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
         }
         .fortaleza {
-            border-left-color: #10B981;
+            border-left-color: #compass-green;
         }
         .oportunidad {
-            border-left-color: #DC2626;
+            border-left-color: #compass-red;
         }
         .icon-circle {
             width: 40px;
@@ -67,13 +67,13 @@
         /* Estilo para las pestañas */
         .tab-button.active {
             background-color: #FFFDD0;
-            border-bottom: 4px solid #6F4E37;
+            border-bottom: 4px solid #map-brown;
             color: #3F2C2C;
             font-weight: 700;
         }
     </style>
     <!-- Carga de iconos Lucide -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@latest  "></script>
 </head>
 <body class="p-4 sm:p-8 flex justify-center items-start min-h-screen">
 
@@ -143,7 +143,7 @@
                             </span>
                             <h3 class="font-bold text-lg text-map-dark">Bases Pedagógicas Claras</h3>
                         </div>
-                        <p class="text-gray-700">Comprenden sólidamente el <strong>enfoque Constructivista</strong>, el <strong>Aprendizaje Activo</strong> y la importancia del <strong>Trabajo Colaborativo</strong> como bases del diseño.</p>
+                        <p class="text-gray-700">Comprenden sólidamente el **enfoque Constructivista**, el **Aprendizaje Activo** y la importancia del **Trabajo Colaborativo** como bases del diseño.</p>
                     </div>
 
                     <!-- Oportunidad I: Conceptualización Específica -->
@@ -154,13 +154,13 @@
                             </span>
                             <h3 class="font-bold text-lg text-map-dark">Conceptualización Específica</h3>
                         </div>
-                        <p class="text-gray-700">Tenemos una base sólida. La siguiente etapa es <strong>enriquecer la articulación</strong> de los principios pedagógicos. <strong>Sugerencia de avance:</strong> Antes de diseñar el reto, pregúntate: "¿En qué fase del <strong>Ciclo de Kolb</strong> (Experiencia, Reflexión, Teoría, Aplicación) estamos?". Esto asegura que el diseño sea <strong>intencional y profundo</strong>.</p>
+                        <p class="text-gray-700">Tenemos una base sólida. La siguiente etapa es **enriquecer la articulación** de los principios pedagógicos. **Sugerencia de avance:** Antes de diseñar el reto, pregúntate: "¿En qué fase del **Ciclo de Kolb** (Experiencia, Reflexión, Teoría, Aplicación) estamos?". Esto asegura que el diseño sea **intencional y profundo**.</p>
                         <p class="text-sm italic border-l-2 border-compass-red pl-2 mt-2 text-map-dark/80">
-                            <strong>Ejemplo simplificado:</strong> En la fase de <strong>"Conceptualización Abstracta"</strong>, usa un <strong>video interactivo</strong> con Genially o un mini-debate para fijar la teoría.
+                            **Ejemplo simplificado:** En la fase de **"Conceptualización Abstracta"**, usa un **video interactivo** con Genially o un mini-debate para fijar la teoría.
                         </p>
                     </div>
 
-                    <!-- ANEXO DE NAVEGACIÓN: EL CICLO DE KOLB -->
+                    <!-- ANEXO DE NAVEGACIÓN: EL CICLO DE KOLB (4 FASES COMPLETAS) -->
                     <div class="lg:col-span-2 mt-6">
                         <h2 class="text-xl sm:text-2xl font-bold text-map-dark border-b-2 border-map-brown pb-2 mb-4 flex items-center">
                             <i data-lucide="compass" class="w-6 h-6 mr-2 text-map-brown"></i> Herramienta de Navegación: Kolb y Gamificación
@@ -182,8 +182,29 @@
                                 </button>
                                 <div id="content-kolb-1" role="region" aria-hidden="true" class="bg-white/90 px-4 pt-0 overflow-hidden max-h-0 transition-[max-height] duration-500 ease-in-out">
                                     <div class="py-4 border-t border-map-brown/10">
-                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> El alumno <strong>hace o vive</strong> una experiencia directa. Es el inicio práctico que rompe con la pasividad.</p>
-                                        <p class="text-sm italic border-l-4 border-compass-green pl-3"><strong>Ejemplo simplificado:</strong> Iniciar con una <strong>trivia rápida</strong> (5 preguntas) sobre el tema. Esto activa el rol de protagonista y los engancha en la <strong>Misión 1</strong>.</p>
+                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> El alumno **hace o vive** una experiencia directa. Es el inicio práctico que rompe con la pasividad.</p>
+                                        <p class="text-sm italic border-l-4 border-compass-green pl-3"><strong>Ejemplo simplificado:</strong> Iniciar con una **trivia rápida** (5 preguntas) sobre el tema. Esto activa el rol de protagonista y los engancha en la **Misión 1**.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Fase 2: Observación Reflexiva -->
+                            <div class="rounded-lg border border-map-brown/30 overflow-hidden">
+                                <button class="w-full text-left p-4 bg-map-brown/10 hover:bg-map-brown/20 transition-colors flex justify-between items-center" aria-expanded="false" aria-controls="content-kolb-2" data-accordion-trigger="kolb-2">
+                                    <div class="grid grid-cols-2 w-full items-center">
+                                        <div class="flex items-center">
+                                            <i data-lucide="eye" class="w-6 h-6 mr-3 text-map-dark"></i>
+                                            <p class="font-bold text-map-dark">2. Observación Reflexiva (Andamiaje)</p>
+                                        </div>
+                                        <div class="flex items-center justify-start lg:justify-center">
+                                            <i data-lucide="chevron-down" class="w-5 h-5 text-map-dark accordion-icon transition-transform" data-icon-target="kolb-2"></i>
+                                        </div>
+                                    </div>
+                                </button>
+                                <div id="content-kolb-2" role="region" aria-hidden="true" class="bg-white/90 px-4 pt-0 overflow-hidden max-h-0 transition-[max-height] duration-500 ease-in-out">
+                                    <div class="py-4 border-t border-map-brown/10">
+                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> El alumno **piensa y reflexiona** sobre lo que hizo. Analiza el error y la estrategia.</p>
+                                        <p class="text-sm italic border-l-4 border-compass-green pl-3"><strong>Ejemplo simplificado:</strong> Hacer una **pregunta de reflexión** al grupo: "¿Qué estrategia usamos y qué debemos ajustar para evitar el error la próxima vez?". (**Metacognición**).</p>
                                     </div>
                                 </div>
                             </div>
@@ -203,12 +224,33 @@
                                 </button>
                                 <div id="content-kolb-3" role="region" aria-hidden="true" class="bg-white/90 px-4 pt-0 overflow-hidden max-h-0 transition-[max-height] duration-500 ease-in-out">
                                     <div class="py-4 border-t border-map-brown/10">
-                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> Se <strong>entiende y organiza</strong> lo aprendido. Se formula la teoría, principio o idea clave.</p>
-                                        <p class="text-sm italic border-l-4 border-compass-red pl-3"><strong>Ejemplo simplificado:</strong> El docente ofrece una <strong>explicación breve y enfocada</strong> (5-10 minutos) sobre el concepto clave que falló el grupo, o pide a un estudiante que lo explique con sus palabras.</p>
+                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> Se **entiende y organiza** lo aprendido. Se formula la teoría, principio o idea clave.</p>
+                                        <p class="text-sm italic border-l-4 border-compass-green pl-3"><strong>Ejemplo simplificado:</strong> El docente ofrece una **explicación breve y enfocada** (5-10 minutos) sobre el concepto clave que falló el grupo, o pide a un estudiante que lo explique con sus palabras.</p>
                                     </div>
                                 </div>
                             </div>
 
+                            <!-- Fase 4: Experimentación Activa -->
+                            <div class="rounded-lg border border-map-brown/30 overflow-hidden">
+                                <button class="w-full text-left p-4 bg-map-brown/10 hover:bg-map-brown/20 transition-colors flex justify-between items-center" aria-expanded="false" aria-controls="content-kolb-4" data-accordion-trigger="kolb-4">
+                                    <div class="grid grid-cols-2 w-full items-center">
+                                        <div class="flex items-center">
+                                            <i data-lucide="hand-metal" class="w-6 h-6 mr-3 text-map-dark"></i>
+                                            <p class="font-bold text-map-dark">4. Experimentación Activa (Endgame)</p>
+                                        </div>
+                                        <div class="flex items-center justify-start lg:justify-center">
+                                            <i data-lucide="chevron-down" class="w-5 h-5 text-map-dark accordion-icon transition-transform" data-icon-target="kolb-4"></i>
+                                        </div>
+                                    </div>
+                                </button>
+                                <div id="content-kolb-4" role="region" aria-hidden="true" class="bg-white/90 px-4 pt-0 overflow-hidden max-h-0 transition-[max-height] duration-500 ease-in-out">
+                                    <div class="py-4 border-t border-map-brown/10">
+                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> Se **aplica el conocimiento** en situaciones nuevas. Es la prueba final (el *Endgame*) donde se demuestra la Maestría.</p>
+                                        <p class="text-sm italic border-l-4 border-compass-green pl-3"><strong>Ejemplo simplificado:</strong> El reto final es **crear un producto** (video, simulación, ensayo) que aplique la nueva teoría. Esto consolida el aprendizaje.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
                         </div>
                     </div>
                     <!-- FIN DE CICLO DE KOLB Y GAMIFICACIÓN -->
@@ -228,7 +270,7 @@
                             </span>
                             <h3 class="font-bold text-lg text-map-dark">Vínculo Motivación-Gamificación</h3>
                         </div>
-                        <p class="text-gray-700">Conectan los retos, niveles y elementos de juego con el aumento del <strong>Engagement</strong> y la generación de <strong>Aprendizaje Significativo</strong>.</p>
+                        <p class="text-gray-700">Conectan los retos, niveles y elementos de juego con el aumento del **Engagement** y la generación de **Aprendizaje Significativo**.</p>
                     </div>
 
                     <!-- Oportunidad II: Enfoque en Motivación Intrínseca -->
@@ -239,20 +281,66 @@
                             </span>
                             <h3 class="font-bold text-lg text-map-dark">Enfoque en Motivación Intrínseca</h3>
                         </div>
-                        <p class="text-gray-700">Es natural empezar con <strong>recompensas externas</strong>, pero el gran salto es diseñar para la <strong>Motivación Intrínseca</strong>. <strong>Sugerencia de avance:</strong> Enfócate en los pilares de la motivación profunda: <strong>Autonomía, Maestría y Propósito</strong> (o Afiliación).</p>
+                        <p class="text-gray-700">Es natural empezar con **recompensas externas**, pero el gran salto es diseñar para la **Motivación Intrínseca**. **Sugerencia de avance:** Enfócate en los pilares de la motivación profunda: **Autonomía, Maestría y Propósito** (o Afiliación).</p>
                         <p class="text-sm italic border-l-2 border-compass-red pl-2 mt-2 text-map-dark/80">
-                            <strong>Ejemplo simplificado:</strong> En lugar de dar un dulce (recompensa externa), da la posibilidad de <strong>elegir un rol</strong> en el próximo proyecto (recompensa interna, Autonomía).
+                            **Ejemplo simplificado:** En lugar de dar un dulce (recompensa externa), da la posibilidad de **elegir un rol** en el próximo proyecto (recompensa interna, Autonomía).
                         </p>
                     </div>
 
-                    <!-- ANEXO DE NAVEGACIÓN: BRÚJULA DE MOTIVACIÓN INTRÍNSECA -->
+                    <!-- ANEXO DE NAVEGACIÓN: BRÚJULA DE MOTIVACIÓN INTRÍNSECA (3 PILARES COMPLETOS) -->
                     <div class="lg:col-span-2 mt-6">
                         <h2 class="text-xl sm:text-2xl font-bold text-map-dark border-b-2 border-intrinsic-blue pb-2 mb-4 flex items-center">
                             <i data-lucide="gem" class="w-6 h-6 mr-2 text-intrinsic-blue"></i> Brújula de Motivación Intrínseca: Los 3 Pilares
                         </h2>
                         <div id="intrinsic-accordion" class="space-y-3">
                             
-                            <!-- Pilar 3: Propósito y Afiliación (EJEMPLO CLARIFICADO) -->
+                            <!-- Pilar 1: Autonomía -->
+                            <div class="rounded-lg border border-intrinsic-blue/30 overflow-hidden">
+                                <button class="w-full text-left p-4 bg-intrinsic-blue/10 hover:bg-intrinsic-blue/20 transition-colors flex justify-between items-center" aria-expanded="false" aria-controls="content-intr-1" data-accordion-trigger="intr-1">
+                                    <div class="flex items-center">
+                                        <i data-lucide="user-cog" class="w-6 h-6 mr-3 text-intrinsic-blue"></i>
+                                        <p class="font-bold text-map-dark">1. Autonomía (Yo decido mi camino)</p>
+                                    </div>
+                                    <i data-lucide="chevron-down" class="w-5 h-5 text-map-dark accordion-icon transition-transform" data-icon-target="intr-1"></i>
+                                </button>
+                                <div id="content-intr-1" role="region" aria-hidden="true" class="bg-white/90 px-4 pt-0 overflow-hidden max-h-0 transition-[max-height] duration-500 ease-in-out">
+                                    <div class="py-4 border-t border-intrinsic-blue/10">
+                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> Sentimiento de control y libre elección. El estudiante **elige cómo, cuándo o con quién** aprender.</p>
+                                        <p class="text-sm italic border-l-4 border-intrinsic-blue pl-3">
+                                            **Ejemplos de Recompensas de Autonomía:**
+                                            <ul class="list-disc ml-6 mt-2">
+                                                <li>Dejar que el estudiante **elija el formato de su entrega** (video vs. ensayo).</li>
+                                                <li>Dar la opción de **elegir un rol** en el equipo (Narrador, Investigador, Diseñador).</li>
+                                            </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Pilar 2: Maestría -->
+                            <div class="rounded-lg border border-intrinsic-blue/30 overflow-hidden">
+                                <button class="w-full text-left p-4 bg-intrinsic-blue/10 hover:bg-intrinsic-blue/20 transition-colors flex justify-between items-center" aria-expanded="false" aria-controls="content-intr-2" data-accordion-trigger="intr-2">
+                                    <div class="flex items-center">
+                                        <i data-lucide="swords" class="w-6 h-6 mr-3 text-intrinsic-blue"></i>
+                                        <p class="font-bold text-map-dark">2. Maestría (Yo soy competente)</p>
+                                    </div>
+                                    <i data-lucide="chevron-down" class="w-5 h-5 text-map-dark accordion-icon transition-transform" data-icon-target="intr-2"></i>
+                                </button>
+                                <div id="content-intr-2" role="region" aria-hidden="true" class="bg-white/90 px-4 pt-0 overflow-hidden max-h-0 transition-[max-height] duration-500 ease-in-out">
+                                    <div class="py-4 border-t border-intrinsic-blue/10">
+                                        <p class="mb-2"><strong class="text-map-dark">Definición:</strong> Deseo de **mejorar constantemente** una habilidad. El reto debe ser justo, ni muy fácil ni imposible (**Flujo**).</p>
+                                        <p class="text-sm italic border-l-4 border-intrinsic-blue pl-3">
+                                            **Ejemplos de Recompensas de Maestría:**
+                                            <ul class="list-disc ml-6 mt-2">
+                                                <li>Usar **niveles claros** (Nivel 1: Conceptos, Nivel 2: Aplicación) para que vean su avance.</li>
+                                                <li>Desbloquear **habilidades o insignias** que demuestren un dominio específico (Ej. "Maestro de Circuitos").</li>
+                                            </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Pilar 3: Propósito y Afiliación -->
                             <div class="rounded-lg border border-intrinsic-blue/30 overflow-hidden">
                                 <button class="w-full text-left p-4 bg-intrinsic-blue/10 hover:bg-intrinsic-blue/20 transition-colors flex justify-between items-center" aria-expanded="false" aria-controls="content-intr-3" data-accordion-trigger="intr-3">
                                     <div class="flex items-center">
@@ -265,10 +353,10 @@
                                     <div class="py-4 border-t border-intrinsic-blue/10">
                                         <p class="mb-2"><strong class="text-map-dark">Definición:</strong> Conexión con un objetivo mayor o con la comunidad. La narrativa es clave para darle valor a la acción.</p>
                                         <p class="text-sm italic border-l-4 border-intrinsic-blue pl-3">
-                                            <strong>Ejemplos de Recompensas de Propósito:</strong>
+                                            **Ejemplos de Recompensas de Propósito:**
                                             <ul class="list-disc ml-6 mt-2">
-                                                <li>Que el éxito del equipo <strong>desbloquee un recurso extra</strong> (pista, material) para la clase o para <strong>otro equipo en el aula</strong> (Afiliación).</li>
-                                                <li>Asignar <strong>Roles Sociales</strong> (Ej. "Mentor del Día") al estudiante.</li>
+                                                <li>Que el éxito del equipo **desbloquee un recurso extra** (pista, material) para la clase o para **otro equipo en el aula** (Afiliación).</li>
+                                                <li>Asignar **Roles Sociales** (Ej. "Mentor del Día") al estudiante.</li>
                                             </ul>
                                         </p>
                                     </div>
@@ -277,6 +365,7 @@
                         </div>
                     </div>
                     <!-- FIN DE BRÚJULA DE MOTIVACIÓN INTRÍNSECA -->
+
 
                      <!-- BLOQUE III: DISEÑO Y ROLES -->
                     <div class="lg:col-span-2 mb-4 mt-6">
@@ -293,7 +382,7 @@
                             </span>
                             <h3 class="font-bold text-lg text-map-dark">Transformación de Roles</h3>
                         </div>
-                        <p class="text-gray-700">Comprenden que el Docente es <strong>Guía</strong> y el Alumno es <strong>Protagonista</strong>. Muestran creatividad al proponer ideas originales y contextualizadas.</p>
+                        <p class="text-gray-700">Comprenden que el Docente es **Guía** y el Alumno es **Protagonista**. Muestran creatividad al proponer ideas originales y contextualizadas.</p>
                     </div>
 
                     <!-- Oportunidad III: Profundizar en Roles y Competencias (ACTUALIZADO) -->
@@ -304,12 +393,12 @@
                             </span>
                             <h3 class="font-bold text-lg text-map-dark">Profundizar en Roles y Competencias</h3>
                         </div>
-                        <p class="text-gray-700">La comprensión de nuestro rol como <strong>Guías</strong> es excelente. <strong>Sugerencia de avance:</strong> Transforma los puntos en <strong>"Feedback Visible"</strong> que enseñe. Úsalos para mostrar una barra de progreso que indique cuánto falta para dominar una habilidad.</p>
+                        <p class="text-gray-700">La comprensión de nuestro rol como **Guías** es excelente. **Sugerencia de avance:** Transforma los puntos en **"Feedback Visible"** que enseñe. Úsalos para mostrar una barra de progreso que indique cuánto falta para dominar una habilidad.</p>
                         <p class="text-sm italic border-l-2 border-compass-red pl-2 mt-2 text-map-dark/80">
-                            <strong>Opciones ligeras para la Barra de Progreso (Feedback Visible):</strong>
+                            **Opciones ligeras para la Barra de Progreso (Feedback Visible):**
                             <ul class="list-disc ml-6 mt-2">
-                                <li><strong>Opción 1: Trello o Pizarra Visual.</strong> Crear 3 columnas (Ej. "Nivel 1: Conceptos", "Nivel 2: Aplicación"). Mover el avatar (o sticker) del estudiante entre columnas a medida que avanza.</li>
-                                <li><strong>Opción 2: Documento Compartido.</strong> Usar una hoja de cálculo con el nombre de cada estudiante y una celda con fondo de color (rojo, amarillo, verde) que cambie según el nivel de dominio alcanzado.</li>
+                                <li>**Opción 1: Trello o Pizarra Visual.** Crear 3 columnas (Ej. "Nivel 1: Conceptos", "Nivel 2: Aplicación"). Mover el avatar (o sticker) del estudiante entre columnas a medida que avanza.</li>
+                                <li>**Opción 2: Documento Compartido.** Usar una hoja de cálculo con el nombre de cada estudiante y una celda con fondo de color (rojo, amarillo, verde) que cambie según el nivel de dominio alcanzado.</li>
                             </ul>
                         </p>
                     </div>
@@ -317,7 +406,7 @@
                 </div> <!-- Fin de Grid -->
             </div>
             
-            <!-- PESTAÑA 2: LECTURA BASE (Contenido nuevo) -->
+            <!-- PESTAÑA 2: LECTURA BASE (Contenido nuevo - Oculto por defecto) -->
             <div id="content-reading" class="tab-content hidden" role="tabpanel" aria-labelledby="tab-2">
                 <h2 class="text-2xl font-bold text-map-dark mb-4 border-b-2 border-map-brown pb-2 flex items-center">
                     <i data-lucide="library" class="w-6 h-6 mr-2 text-map-brown"></i> Fundamentos Teóricos de la Narrativa Activa
@@ -332,11 +421,11 @@
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div>
                                 <strong class="text-intrinsic-blue">Rol del Docente (El Guía):</strong>
-                                <p class="text-gray-700 text-sm">Pasa de transmisor de información a <strong>facilitador, guía y coordinador</strong> del aprendizaje. Requiere preparación y diseño de actividades significativas.</p>
+                                <p class="text-gray-700 text-sm">Pasa de transmisor de información a **facilitador, guía y coordinador** del aprendizaje. Requiere preparación y diseño de actividades significativas.</p>
                             </div>
                             <div>
                                 <strong class="text-intrinsic-blue">Rol del Estudiante (El Protagonista):</strong>
-                                <p class="text-gray-700 text-sm">Se convierte en <strong>protagonista activo</strong>, asumiendo responsabilidad por la construcción de su conocimiento en un marco de interacción social y personal.</p>
+                                <p class="text-gray-700 text-sm">Se convierte en **protagonista activo**, asumiendo responsabilidad por la construcción de su conocimiento en un marco de interacción social y personal.</p>
                             </div>
                         </div>
                     </div>
@@ -347,19 +436,19 @@
                         <dl class="space-y-3">
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">1. La Narrativa Poderosa (El Alma):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Es el <strong>Hilo Conductor</strong> que envuelve el contenido en un 'Por Qué' emocional y significativo. Convierte al estudiante de espectador en <strong>Héroe</strong>.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Es el **Hilo Conductor** que envuelve el contenido en un 'Por Qué' emocional y significativo. Convierte al estudiante de espectador en **Héroe**.</dd>
                             </div>
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">2. Los Retos Desafiantes (El Motor):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Diseña el camino para que la <strong>dificultad se equilibre con la habilidad</strong>, manteniéndolo en el <strong>Flujo</strong>. Siempre de lo simple a lo complejo.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Diseña el camino para que la **dificultad se equilibre con la habilidad**, manteniéndolo en el **Flujo**. Siempre de lo simple a lo complejo.</dd>
                             </div>
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">3. El Estudiante Activo (El Protagonista):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Cede el control. El Protagonista debe empuñar el cetro de la <strong>Autonomía y la Decisión</strong>.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Cede el control. El Protagonista debe empuñar el cetro de la **Autonomía y la Decisión**.</dd>
                             </div>
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">4. El Feedback Visible (El Espejo):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">La <strong>retroalimentación</strong> debe ser constante e inmediata. Haz que cada punto y cada insignia sean un espejo que reconozca el trabajo y anime a seguir.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">La **retroalimentación** debe ser constante e inmediata. Haz que cada punto y cada insignia sean un espejo que reconozca el trabajo y anime a seguir.</dd>
                             </div>
                         </dl>
                     </div>
@@ -370,15 +459,15 @@
                         <dl class="space-y-3">
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">Coherencia (La Brújula):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Unifica Narrativa, Retos y Recompensas para que todo apunte al <strong>Objetivo Curricular</strong>.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Unifica Narrativa, Retos y Recompensas para que todo apunte al **Objetivo Curricular**.</dd>
                             </div>
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">Inclusión (El Mapa Flexible):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Asegura <strong>múltiples caminos</strong> hacia la meta (DUA), donde la colaboración es más valiosa que la competición.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Asegura **múltiples caminos** hacia la meta (DUA), donde la colaboración es más valiosa que la competición.</dd>
                             </div>
                             <div class="flex">
                                 <dt class="font-bold text-map-dark w-1/3 sm:w-1/4">Motivación (El Tesoro):</dt>
-                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Mantener al estudiante en el <strong>Flujo</strong> (dificultad equilibrada con habilidad) para un compromiso profundo.</dd>
+                                <dd class="text-gray-700 w-2/3 sm:w-3/4 text-sm">Mantener al estudiante en el **Flujo** (dificultad equilibrada con habilidad) para un compromiso profundo.</dd>
                             </div>
                         </dl>
                     </div>
@@ -430,6 +519,7 @@
             });
         });
 
+
         // Lógica del Acordeón para Kolb y Gamificación
         const accordionTriggers = document.querySelectorAll('[data-accordion-trigger]');
 
@@ -440,6 +530,22 @@
                 const icon = button.querySelector(`[data-icon-target="${id}"]`);
                 const isExpanded = button.getAttribute('aria-expanded') === 'true';
 
+                // Cierra todos los otros acordeones (opcional, para mantener uno abierto a la vez)
+                // document.querySelectorAll('[data-accordion-trigger]').forEach(otherButton => {
+                //     if (otherButton !== button) {
+                //         const otherId = otherButton.getAttribute('data-accordion-trigger');
+                //         const otherContent = document.getElementById(`content-${otherId}`);
+                //         const otherIcon = otherButton.querySelector(`[data-icon-target="${otherId}"]`);
+                        
+                //         if (otherButton.getAttribute('aria-expanded') === 'true') {
+                //             otherButton.setAttribute('aria-expanded', 'false');
+                //             otherContent.setAttribute('aria-hidden', 'true');
+                //             otherContent.style.maxHeight = '0';
+                //             if(otherIcon) otherIcon.classList.remove('rotate-180');
+                //         }
+                //     }
+                // });
+
                 // Abre o cierra el acordeón actual
                 if (isExpanded) {
                     button.setAttribute('aria-expanded', 'false');
@@ -449,6 +555,7 @@
                 } else {
                     button.setAttribute('aria-expanded', 'true');
                     targetContent.setAttribute('aria-hidden', 'false');
+                    // Se usa scrollHeight para animar la altura (max-height)
                     targetContent.style.maxHeight = targetContent.scrollHeight + 'px';
                     if(icon) icon.classList.add('rotate-180');
                 }
